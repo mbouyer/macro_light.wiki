@@ -32,3 +32,7 @@ A cette occasion on peut aussi coller l'aimant sur son support avec la résine (
 Voici l'ensemble assemblé et monté sur le caisson de l'appareil photo:
 ![fini éteint](https://github.com/mbouyer/macro_light/blob/master/images/PC212019.JPG)
 ![fini allumé](https://github.com/mbouyer/macro_light/blob/master/images/PC212020.JPG)
+
+Et voici deux exemples de photo, sans et avec l'éclairage
+![test éteint](https://github.com/mbouyer/macro_light/blob/master/images/PC212021.JPG)
+![test allumé](https://github.com/mbouyer/macro_light/blob/master/images/PC212023.JPG)
