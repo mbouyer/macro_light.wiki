@@ -9,4 +9,17 @@ Un courant de 50mA devrait donner un flux lumineux de 6x24lm, ce qui devrait êt
 
 [https://github.com/mbouyer/macro_light/blob/master/power.pdf](schema de l'alimentation)
 
-L'alimentation est réalisée autour d'un circuit microchip MCP1662. Il peut fournir une tension de sortie jusqu'a 36V pour une alimentation entre 2,4 et 5,5V (ce qui permet de l'alimenter avec 2 ou 3 piles alcalines AAA). Le schema est largement repris du datasheet constructeur. L'arret/marche est réalisé par un interrupteur ILS, qui sera commandé à distance par un aimant (cela permet de faire une commande à travers une parroi sans problème d'étanchéité - solution classique pour le matériel de plongée :). 
+L'alimentation est réalisée autour d'un circuit microchip MCP1662. Il peut fournir une tension de sortie jusqu'a 36V pour une alimentation entre 2,4 et 5,5V (ce qui permet de l'alimenter avec 2 ou 3 piles alcalines AAA). Le schema est largement repris du datasheet constructeur. L'arret/marche est réalisé par un interrupteur ILS, qui sera commandé à distance par un aimant (cela permet de faire une commande à travers une parroi sans problème d'étanchéité - solution classique pour le matériel de plongée :). La régulation du courant dans les LEDs se fait à travers 3 résistances en parallèle (R2-R3-R4), ceci pour faciliter un ajustement éventuel de l'intensité lors des tests.
+
+Les LEDs sont soudées sur de petit PCBs individuels, qui sont ensuite reliés entre eux par des fils. l'ILS est également soudée sur fils pour la placer entre deux LEDs sur l'anneau.
+
+L'anneau supportant l'électronique est conçu avec le logiciel openscad (fichier openscad/ring.scad), et réalisé avec une imprimante 3D Ultimaker. Il contient des petit plots pour positioner et incliner les LEDs.
+Un second anneau (openscad/suppport_aimant.scad) viens se clipser sur le premier et supporte l'aimant. La rotation de cet anneau déplace l'aimant sur l'ILS et permet allumer/éteindre.
+
+Anneau supportant l'électronique, avec l'électronique installée (les PCBs sont maintenus par des points de glue)
+![anneau électronique](https://github.com/mbouyer/macro_light/blob/master/images/PC192005.JPG)
+il ne reste plus qu'a couler une résine époxy transparente pour le rendre étanche. L'utilisation d'une cloche à vide permet d´éliminer les bulles.
+![coulage résine 1](https://github.com/mbouyer/macro_light/blob/master/images/PC192008.JPG)
+
+Un boitier 3 piles AAA (diamètre 22mm) se loge dans un T PVC de plomberie diamètre 32. Un bouchon fileté sera collé sur chaque extrémité du T, l'électronique s'insère dans l'orifice suppérieur du T et est maintenu par de la résine époxy. Pour permettre le coulage sans remplir tout le T, il faut confectionner un bouchon diamètre 32 à placer au fond du T (ici réalisé avec un rebut de PCB mais du plastique ou du bois ferait l'affaire). 2 petit trous permettent le passage des fils.
+[https://github.com/mbouyer/macro_light/blob/master/images/PC202010.JPG](T avec bouchon)
